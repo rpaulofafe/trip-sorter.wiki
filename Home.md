@@ -19,7 +19,7 @@ shortest path between two nodes
 * js/responseJSON/response.js contains the test data delivered in response.json. I needed
 to convert the json file to js to be able to load it without server-side. The cross-origin resource sharing security requires server-side.
 
-#4. The Algorithm
+# 4. The Algorithm
 * The algorithm used for both “cheapest” and “fastest” options is the Dijkstra algorithm to find the shortest path between two nodes
 * The cost of the edge is either the price (“cheapest”) or the time in minutes (“fastest”)
 * The implementation of the Dijkstra algorithm expects at maximum a single directed edge
